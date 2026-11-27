@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Laundry HiEnd 2",
+  "description": "Prototipe sistem manajemen operasional laundry multi-peran untuk Karyawan, Pelanggan, dan Kurir dengan pelacakan status real-time dan sinkronisasi lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
